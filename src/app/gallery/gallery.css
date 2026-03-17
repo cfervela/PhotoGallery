@@ -1,0 +1,36 @@
+ul{padding: 0; width: 1200px; margin: 20px auto}
+li{display: inline;}
+
+.tn{
+  margin: 6px;
+  border: 4px solid #B1B262;
+  box-shadow: #86843B 1px 1px 8px 1px;
+}
+
+img{
+  transition: transform 0.3s ease;
+}
+
+img:hover{
+  box-shadow: #86843B 1px 1px 8px 1px;
+  transform: scale(1.1);
+}
+
+.btn{
+  background: #D38562;
+  color: #fff;
+  font-family: "American Typewriter", cursive;
+  transition: transform 0.3s ease;
+}
+
+.btn:hover{
+  background: #CE6539;
+  border: none;
+  color: #fff;
+}
+
+.btn.active,
+.btn:focus{
+  background: #CE6539;
+  color: #fff;
+}

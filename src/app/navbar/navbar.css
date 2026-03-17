@@ -1,0 +1,20 @@
+nav{
+  font-family: "American Typewriter", cursive;
+  background-color: #B1B262 !important;
+}
+
+.navbar-brand{
+  color: #86843B;
+}
+
+.navbar-brand:hover{
+  color: #F8F8F8;
+}
+
+.logo{
+  color: #F8F8F8;
+  font-family: "American Typewriter", cursive;
+  font-size: 1.5em;
+}
+
+

@@ -1,0 +1,14 @@
+  <div class="row py-5">
+    <div class="col py-3">
+      <button class="btn btn-md" [class.active]="filterBy==='all'" (click)="filterBy='all'">All Genres</button>
+      <button class="btn btn-md ms-2" [class.active]="filterBy==='dystopian'" (click)="filterBy='dystopian'">Dystopian</button>
+      <button class="btn btn-md ms-2" [class.active]="filterBy==='romance'" (click)="filterBy='romance'">Romance</button>
+      <button class="btn btn-md ms-2" [class.active]="filterBy==='classics'" (click)="filterBy='classics'">Classics</button>
+      <button class="btn btn-md ms-2" [class.active]="filterBy==='fantasy'" (click)="filterBy='fantasy'">Fantasy</button>
+    </div>
+    <ul id="thumbnailList">
+      <li *ngFor="let image of (visibleImages | imageFilter:filterBy)" class="ms-2">
+        <img src="{{image.url}}" class="tn" width="150" height="250">
+      </li>
+    </ul>
+  </div>
